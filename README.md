@@ -1,16 +1,38 @@
-## Hi there 👋
+# Hi, I'm Omar Faruq 👋
 
-<!--
-**Methiz/Methiz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Python Automation Developer
 
-Here are some ideas to get you started:
+I build automation systems using Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Services
+
+- Telegram Bots
+- Trading Automation
+- API Integration
+- Web Scraping
+- Pine Script
+- Data Automation
+
+### Tech Stack
+
+- Python
+- FastAPI
+- Pandas
+- Requests
+- Selenium
+- BeautifulSoup
+- TradingView
+- Pine Script
+- Git
+- GitHub
+
+### Currently Learning
+
+- Docker
+- AWS
+- PostgreSQL
+
+### Contact
+
+- Upwork
+- GitHub
